@@ -1,13 +1,13 @@
 {
-  "versionCode": 13,
-  "versionName": "0.12",
-  "apk": "Mosaico-0.12.apk",
-  "size": 54544633,
-  "sha256": "4d6955027ee4a15d31fbaca51a74bb363997bb0c598ba6c11e57fc465b59299c",
+  "versionCode": 14,
+  "versionName": "0.13",
+  "apk": "Mosaico-0.13.apk",
+  "size": 54659325,
+  "sha256": "8f3f2b89fb06e79390830735ed32ff08e7b5a7a3dd2d3bbf6c6b0e614fab8b70",
   "notes": [
-    "Ti ascolto direttamente, con le parole che compaiono mentre parli",
-    "Più comandi in una frase sola",
-    "Organizza: preparo i passi, tu li tocchi",
-    "Non hai capito: segni gli errori e invii l'elenco"
+    "Cosa mi sono perso? Le notifiche riassunte sul telefono",
+    "Rispondi ai messaggi da qui, controllando il testo",
+    "Prova Mosaico: controlliamo insieme che funzioni tutto",
+    "Guida divisa in tre parti"
   ]
 }
