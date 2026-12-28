@@ -1,10 +1,11 @@
 {
-  "versionCode": 16,
-  "versionName": "0.15",
-  "apk": "Mosaico-0.15.apk",
-  "size": 84412319,
-  "sha256": "b0143d9bfa55dcef624b9444ebe6586cd176f179e59f66f1fb509b53ba54a655",
+  "versionCode": 17,
+  "versionName": "0.16",
+  "apk": "Mosaico-0.16.apk",
+  "size": 80697743,
+  "sha256": "df38cbbd68ab928446fc79f1aa1958acbc165781bf74aa1ce3ac30d33036480a",
   "notes": [
-    "Rimetti com'era prima: provi tutto senza paura e torni indietro quando vuoi"
+    "Cosa vuole questa lettera? Una foto, e ti dico cosa fare ed entro quando",
+    "Ti capisco meglio: spese dette a voce e lista della spesa"
   ]
 }
