@@ -1,11 +1,13 @@
 {
-  "versionCode": 12,
-  "versionName": "0.11",
-  "apk": "Mosaico-0.11.apk",
-  "size": 54495393,
-  "sha256": "967addb5a715c3bc0c6837779eeb66e6a18ba3cc1f682688af83f7ef618c7674",
+  "versionCode": 13,
+  "versionName": "0.12",
+  "apk": "Mosaico-0.12.apk",
+  "size": 54544633,
+  "sha256": "4d6955027ee4a15d31fbaca51a74bb363997bb0c598ba6c11e57fc465b59299c",
   "notes": [
-    "Schermata di benvenuto con il pulsante Usa Mosaico come home",
-    "Il popup degli aggiornamenti arriva da solo"
+    "Ti ascolto direttamente, con le parole che compaiono mentre parli",
+    "Più comandi in una frase sola",
+    "Organizza: preparo i passi, tu li tocchi",
+    "Non hai capito: segni gli errori e invii l'elenco"
   ]
 }
