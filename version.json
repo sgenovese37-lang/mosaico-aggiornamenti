@@ -1,13 +1,12 @@
 {
-  "versionCode": 10,
-  "versionName": "0.9",
-  "apk": "Mosaico-0.9.apk",
-  "size": 54396201,
-  "sha256": "83881652ba02dc585ab3b971f1efe95bcad01508ebdf5be2f16e8389b137de37",
+  "versionCode": 11,
+  "versionName": "0.10",
+  "apk": "Mosaico-0.10.apk",
+  "size": 54479009,
+  "sha256": "f3263a79baca85176494957ebe94189eb04511dff241bc3268cf3c7ab95e24ab",
   "notes": [
-    "Messaggi a senso: dimmi cosa vuoi dire e a chi, il testo lo scrivo io",
-    "Fammi un'app: contatori, liste, estrazioni e timer montati a parole",
-    "Scegli la mia voce e la velocità",
-    "Dopo ogni aggiornamento ti spiego cosa c'è di nuovo"
+    "Scudo: ti avviso se un messaggio, un link o una telefonata sembra una truffa",
+    "Il testo dei messaggi lo decidi tu: lo correggi prima di inviarlo",
+    "Segnala i numeri molesti: la prossima volta li rifiuto"
   ]
 }
