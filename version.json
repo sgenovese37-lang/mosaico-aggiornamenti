@@ -1,14 +1,13 @@
 {
-  "versionCode": 9,
-  "versionName": "0.8",
-  "apk": "Mosaico-0.8.apk",
-  "size": 54281513,
-  "sha256": "2be49018667026467987d8cc63f7337724be2f0206a88547deac198583ce618d",
+  "versionCode": 10,
+  "versionName": "0.9",
+  "apk": "Mosaico-0.9.apk",
+  "size": 54396201,
+  "sha256": "83881652ba02dc585ab3b971f1efe95bcad01508ebdf5be2f16e8389b137de37",
   "notes": [
-    "Ti rispondo a voce quando mi parli",
-    "Routine: quando dico buonanotte, metti la sveglia alle 7 e silenzia tutto",
-    "Mi ricordo le cose: ho parcheggiato in via Roma 12",
-    "Meteo, impegni, note, spese, torcia, musica e volume",
-    "La scheda si accende un pezzo alla volta, con le cose nuove che provi"
+    "Messaggi a senso: dimmi cosa vuoi dire e a chi, il testo lo scrivo io",
+    "Fammi un'app: contatori, liste, estrazioni e timer montati a parole",
+    "Scegli la mia voce e la velocità",
+    "Dopo ogni aggiornamento ti spiego cosa c'è di nuovo"
   ]
 }
