@@ -1,13 +1,10 @@
 {
-  "versionCode": 15,
-  "versionName": "0.14",
-  "apk": "Mosaico-0.14.apk",
-  "size": 84395935,
-  "sha256": "cdf981ba44c20d0e043ace9125c5cd26f3b10028e8b67e86e9b852cb0a38cb82",
+  "versionCode": 16,
+  "versionName": "0.15",
+  "apk": "Mosaico-0.15.apk",
+  "size": 84412319,
+  "sha256": "b0143d9bfa55dcef624b9444ebe6586cd176f179e59f66f1fb509b53ba54a655",
   "notes": [
-    "Missioni: mi affidi una cosa e la seguo da solo",
-    "Cerco io sul web e ti rispondo con le fonti",
-    "Whisper: scopri chi capisce meglio la tua voce",
-    "Mosaico diventa mOSAIco"
+    "Rimetti com'era prima: provi tutto senza paura e torni indietro quando vuoi"
   ]
 }
