@@ -1,12 +1,11 @@
 {
-  "versionCode": 11,
-  "versionName": "0.10",
-  "apk": "Mosaico-0.10.apk",
-  "size": 54479009,
-  "sha256": "f3263a79baca85176494957ebe94189eb04511dff241bc3268cf3c7ab95e24ab",
+  "versionCode": 12,
+  "versionName": "0.11",
+  "apk": "Mosaico-0.11.apk",
+  "size": 54495393,
+  "sha256": "967addb5a715c3bc0c6837779eeb66e6a18ba3cc1f682688af83f7ef618c7674",
   "notes": [
-    "Scudo: ti avviso se un messaggio, un link o una telefonata sembra una truffa",
-    "Il testo dei messaggi lo decidi tu: lo correggi prima di inviarlo",
-    "Segnala i numeri molesti: la prossima volta li rifiuto"
+    "Schermata di benvenuto con il pulsante Usa Mosaico come home",
+    "Il popup degli aggiornamenti arriva da solo"
   ]
 }
