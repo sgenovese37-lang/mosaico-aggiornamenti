@@ -1,11 +1,14 @@
 {
-  "versionCode": 8,
-  "versionName": "0.7.1",
-  "apk": "Mosaico-0.7.1.apk",
-  "size": 54150265,
-  "sha256": "16279683f0d999211b70f07f456ccb4560b6f864c13cde89780fc8915e471d9c",
+  "versionCode": 9,
+  "versionName": "0.8",
+  "apk": "Mosaico-0.8.apk",
+  "size": 54281513,
+  "sha256": "2be49018667026467987d8cc63f7337724be2f0206a88547deac198583ce618d",
   "notes": [
-    "Sveglie più precise: vale sempre l'orario che dici tu",
-    "Primo aggiornamento con il pulsante AGGIORNA"
+    "Ti rispondo a voce quando mi parli",
+    "Routine: quando dico buonanotte, metti la sveglia alle 7 e silenzia tutto",
+    "Mi ricordo le cose: ho parcheggiato in via Roma 12",
+    "Meteo, impegni, note, spese, torcia, musica e volume",
+    "La scheda si accende un pezzo alla volta, con le cose nuove che provi"
   ]
 }
