@@ -1,0 +1,11 @@
+{
+  "versionCode": 8,
+  "versionName": "0.7.1",
+  "apk": "Mosaico-0.7.1.apk",
+  "size": 54150265,
+  "sha256": "16279683f0d999211b70f07f456ccb4560b6f864c13cde89780fc8915e471d9c",
+  "notes": [
+    "Sveglie più precise: vale sempre l'orario che dici tu",
+    "Primo aggiornamento con il pulsante AGGIORNA"
+  ]
+}
