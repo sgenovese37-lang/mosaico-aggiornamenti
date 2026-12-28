@@ -1,11 +1,10 @@
 {
-  "versionCode": 17,
-  "versionName": "0.16",
-  "apk": "Mosaico-0.16.apk",
-  "size": 80697743,
-  "sha256": "df38cbbd68ab928446fc79f1aa1958acbc165781bf74aa1ce3ac30d33036480a",
+  "versionCode": 18,
+  "versionName": "0.17",
+  "apk": "Mosaico-0.17.apk",
+  "size": 51315825,
+  "sha256": "ae74aa4ef7fc96e34809ceb0310b0a40943ecffad7230a7c1ab3700a2c118d2e",
   "notes": [
-    "Cosa vuole questa lettera? Una foto, e ti dico cosa fare ed entro quando",
-    "Ti capisco meglio: spese dette a voce e lista della spesa"
+    "Più leggero: l'app pesa 51 MB invece di 81"
   ]
 }
