@@ -1,10 +1,11 @@
 {
-  "versionCode": 18,
-  "versionName": "0.17",
-  "apk": "Mosaico-0.17.apk",
-  "size": 51315825,
-  "sha256": "ae74aa4ef7fc96e34809ceb0310b0a40943ecffad7230a7c1ab3700a2c118d2e",
+  "versionCode": 19,
+  "versionName": "0.18",
+  "apk": "Mosaico-0.18.apk",
+  "size": 51332209,
+  "sha256": "af464587e1db205fc9b3816b925554be014e7fa5e5ae62c633ab24be73d54096",
   "notes": [
-    "Più leggero: l'app pesa 51 MB invece di 81"
+    "Le tue promesse: ti propongo di ricordartele",
+    "Scadenze in arrivo nelle notifiche"
   ]
 }
